@@ -22,7 +22,7 @@
 
       go-standard = {
         pname = "go-localsync";
-        vendorHash = "sha256-gG4bDYOp50dlHWvr9GQhVh6MtqIu/kBIIDtchyXXnqo=";
+        vendorHash = "sha256-6gCPjlXpi8Fwbw8PNEfF9ZRB7VHDtG31JYwGdt6CPkQ=";
         description = "Generic synchronization SDK with CQRS";
 
         # One-command full suite: `nix flake check` now runs build + format +
