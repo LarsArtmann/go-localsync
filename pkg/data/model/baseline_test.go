@@ -102,6 +102,10 @@ func TestBaselineDiffEmptyHashOneSideStaysUnchanged(t *testing.T) {
 	remote.ContentHash = id.NewContentHash("hash-2")
 
 	if got := BaselineFromItem(local).Diff(&remote); got != DiffUnchanged {
-		t.Errorf("hashless baseline Diff = %s, want %s (hashes only compare when both sides carry one)", got, DiffUnchanged)
+		t.Errorf(
+			"hashless baseline Diff = %s, want %s (hashes only compare when both sides carry one)",
+			got,
+			DiffUnchanged,
+		)
 	}
 }
